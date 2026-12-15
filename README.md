@@ -26,6 +26,14 @@ The automated pipeline ensures that whenever new code is pushed to the `main` br
 
 ---
 
+## 📸 Verification & Evidence
+
+![CI pipeline green](./docs/screenshots/013-image.png)
+
+![Coverage artifact](./docs/screenshots/012-image.png)
+
+---
+
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |

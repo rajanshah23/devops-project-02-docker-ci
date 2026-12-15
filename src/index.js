@@ -15,7 +15,12 @@ app.get('/api/greet', (req, res) => {
         // Simulate a server error for testing pipeline failures
         return res.status(500).json({ error: "Internal Server Error" });
     }
-    res.json({ message: `Hello, ${name}! Welcome to the DevOps API.` });
+    res.json({ message: `Hello, ${name} from a Production-Grade Docker Container!` });
+});
+
+
+app.get('/api/health', (req, res) => {
+    res.json({ status: 'OK', timestamp: new Date().toISOString() });
 });
 
 // Start the server (only if not in test mode)
